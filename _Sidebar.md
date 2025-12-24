@@ -21,5 +21,8 @@
 * [[Contributing]]
 * [[FAQ]]
 
+**Articles**
+* [[BeatSaverAdventCalendar2025|Advent Calendar 2025]]
+
 ---
 🌐 [[Home.ja|日本語]]
