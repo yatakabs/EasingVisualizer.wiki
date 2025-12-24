@@ -1,6 +1,8 @@
 # 二年ぶりのクリスマス
 
-🌅 こんばんは、朝です 🌅🎄 これは [Beat Saber Advent Calendar 2025](https://adventar.org/calendars/11369) - 24日目の記事です 🎄
+🌅 こんばんは、朝です 🌅
+
+🎄 これは [Beat Saber Advent Calendar 2025](https://adventar.org/calendars/11369) - 24日目の記事です 🎄
 
 投稿時刻は12月24日の午前25時です。ごめんなさい。
 
