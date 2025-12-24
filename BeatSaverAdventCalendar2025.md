@@ -113,7 +113,7 @@ Easing Visualizer というド直球の名前です。
 
 #### 比較モード
 
-![比較モード：複数のイージング関数を並べて表示](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/comparison-mode-overview.png)
+![比較モード：複数のイージング関数を並べて表示](screenshots/comparison-mode-overview.png)
 
 複数のイージング関数を並べて表示して、動きを比較できます。[Script Mapper](https://github.com/hibit-at/Scriptmapper) でどのイージング関数を使うか迷った時に便利です。最大24個まで追加できます。でも多すぎると大変です。
 
@@ -123,7 +123,7 @@ Easing Visualizer というド直球の名前です。
 
 #### Script Mapper モード 
 
-![Script Mapper モード：3つのビュー（Third Person、First Person、Timing Graph）を同時表示](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/scriptmapper-mode-three-views.png)
+![Script Mapper モード：3つのビュー（Third Person、First Person、Timing Graph）を同時表示](screenshots/scriptmapper-mode-three-views.png)
 
 [Script Mapper](https://github.com/hibit-at/Scriptmapper) のブックマーク形式で Camera Movement のコマンドを記述し、その動きを確認できます。複数のウェイポイントを繋げて、複雑なカメラパスを作成できます。
 
@@ -142,13 +142,13 @@ dpos_4_2_2_55,stop
 
 プリセットのカメラパスもいくつか用意しています。ドロップダウンから選択するだけです。簡単です。
 
-![モード切り替え：ツールバーのモードスイッチャー](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/ui-mode-switcher.png)
+![モード切り替え：ツールバーのモードスイッチャー](screenshots/ui-mode-switcher.png)
 
 ### 比較モードの使い方
 
 #### 表示するイージング関数の選択
 
-![イージング関数パネルの追加：Addボタンから関数を選択](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/add-easing-panel.png)
+![イージング関数パネルの追加：Addボタンから関数を選択](screenshots/add-easing-panel.png)
 
 ツールバーの「Add」ボタンをクリックすると、イージング関数のリストが表示されます。好きな関数を選択するとパネルが追加されます。最大24個まで追加できます。でも多すぎると大変です。
 
@@ -158,7 +158,7 @@ dpos_4_2_2_55,stop
 
 #### 表示方法の選択
 
-![表示モードツールバー：Glow、Graph、Camera、Valueの切り替え](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/display-mode-toolbar.png)
+![表示モードツールバー：Glow、Graph、Camera、Valueの切り替え](screenshots/display-mode-toolbar.png)
 
 ツールバーで4種類の表示方法を選択できます。Glow、Graph、Camera、Value。全部同時に表示することもできます。好きなものだけ選んでください。
 
@@ -166,7 +166,7 @@ dpos_4_2_2_55,stop
 
 光の強さでイージング関数の出力を表現しています。0から1まで変化する円の輝度でイージング関数の動きが分かります。雰囲気が分かります。
 
-![Glow プレビュー：光の強さでイージングを表現](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/glow-preview.png)
+![Glow プレビュー：光の強さでイージングを表現](screenshots/glow-preview.png)
 
 ##### Graph Preview
 
@@ -174,7 +174,7 @@ dpos_4_2_2_55,stop
 
 Gamma補正を使っている場合は、元のカーブも点線で表示されます。補正前と補正後の違いが分かります。
 
-![Graph プレビュー：2Dグラフでイージングカーブを表示](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/graph-preview.png)
+![Graph プレビュー：2Dグラフでイージングカーブを表示](screenshots/graph-preview.png)
 
 ##### Camera Preview
 
@@ -182,7 +182,7 @@ Gamma補正を使っている場合は、元のカーブも点線で表示され
 
 カメラの Start Position と End Position は Advanced Settings で変更できます。アスペクト比や座標系も選べます。細かいですね。
 
-![Camera プレビュー：3D空間でカメラの動きを表示](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/camera-preview.png)
+![Camera プレビュー：3D空間でカメラの動きを表示](screenshots/camera-preview.png)
 
 ##### Value Preview
 
@@ -190,17 +190,17 @@ Input と Output の数値を表示しています。0-100%のバーで進行度
 
 数値派の人向け。
 
-![Value プレビュー：Input/Outputの数値とプログレスバー](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/value-preview.png)
+![Value プレビュー：Input/Outputの数値とプログレスバー](screenshots/value-preview.png)
 
 #### その他の操作
 
 再生速度は 0.25x から 3x まで調整できます。ゆっくり見たいときは遅く、サクサク確認したいときは速く。
 
-![再生速度セレクター：0.25xから3xまで調整可能](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/speed-selector.png)
+![再生速度セレクター：0.25xから3xまで調整可能](screenshots/speed-selector.png)
 
 Advanced Settings で Manual Input Mode を有効にするとスライダーで好きなタイミングで止められます。フレーム単位で確認したい場合に利用できるかと思います。
 
-![Manual Input Mode：スライダーで任意のタイミングを指定](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/manual-input-mode.png)
+![Manual Input Mode：スライダーで任意のタイミングを指定](screenshots/manual-input-mode.png)
 
 こんな感じです。
 
@@ -208,11 +208,11 @@ Advanced Settings で Manual Input Mode を有効にするとスライダーで�
 
 ツールバーの Mode Switcher で [Script Mapper](https://github.com/hibit-at/Scriptmapper) モードに切り替えられます。このモードでは [Script Mapper](https://github.com/hibit-at/Scriptmapper) のブックマーク形式でカメラパスを作成し、Beat Saber 起動前にその動きを確認できます。複数のウェイポイントを繋げて複雑なカメラワークを実現できます。
 
-![Script Mapper モード：ブックマーク入力エリア](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/scriptmapper-input-area.png)
+![Script Mapper モード：ブックマーク入力エリア](screenshots/scriptmapper-input-area.png)
 
 #### プリセット
 
-![プリセットセレクター：ドロップダウンからカメラパスを選択](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/preset-selector.png)
+![プリセットセレクター：ドロップダウンからカメラパスを選択](screenshots/preset-selector.png)
 
 いくつかのプリセットカメラパスを用意しています。Preset Selector のドロップダウンから選択するだけです。
 
@@ -231,7 +231,7 @@ dpos_0_1.5_-5_65,OQuad
 dpos_4_2_2_55,stop
 ```
 
-![Script Mapper：ブックマーク入力例](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/scriptmapper-example-bookmarks.png)
+![Script Mapper：ブックマーク入力例](screenshots/scriptmapper-example-bookmarks.png)
 
 各行が1つのウェイポイントです。カンマの後ろにイージング関数を指定します。`IOQuad` は EaseInOut Quadratic、`IQuad` は EaseIn Quadratic、`OQuad` は EaseOut Quadratic という意味です。[Script Mapper](https://github.com/hibit-at/Scriptmapper) と同じ形式です。
 
@@ -243,17 +243,17 @@ dpos_4_2_2_55,stop
 
 Third Person View はカメラパス全体を外から見る感じです。カメラの軌跡が見えます。Beat Saber の人型モデルも表示されます。
 
-![Third Person View：カメラパス全体を外から確認](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/third-person-view.png)
+![Third Person View：カメラパス全体を外から確認](screenshots/third-person-view.png)
 
 First Person View はカメラ目線で見る感じです。プレイヤー視点です。実際の Beat Saber で見える映像に近いです。
 
-![First Person View：カメラ目線での表示](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/first-person-view.png)
+![First Person View：カメラ目線での表示](screenshots/first-person-view.png)
 
 Timing Graph はタイムラインで見る感じです。どのタイミングでどのセグメントが実行されているかが分かります。
 
-![Timing Graph：タイムラインでセグメントのタイミングを確認](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/timing-graph.png)
+![Timing Graph：タイムラインでセグメントのタイミングを確認](screenshots/timing-graph.png)
 
-![Script Mapper：3つのビューを同時表示](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/scriptmapper-all-views.png)
+![Script Mapper：3つのビューを同時表示](screenshots/scriptmapper-all-views.png)
 
 3つ同時に表示されます。便利です。
 
@@ -267,7 +267,7 @@ Timing Graph はタイムラインで見る感じです。どのタイミング�
 
 ゆっくり見たいときは遅く、サクサク確認したいときは速く。それだけです。簡単ですね。
 
-![再生速度調整：ツールバーのSpeedから選択](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/speed-selector.png)
+![再生速度調整：ツールバーのSpeedから選択](screenshots/speed-selector.png)
 
 #### Manual Input Mode
 
@@ -283,7 +283,7 @@ Gamma補正を使うとグラフに元のカーブも点線で表示されます
 
 ※ まず使うことはありません。イージング関数にガンマ補正をかける意味もなければ、 Script Mapper や CameraMovement プラグインも対応していません。
 
-![Gamma Correction：補正前（点線）と補正後のカーブ比較](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/gamma-correction.png)
+![Gamma Correction：補正前（点線）と補正後のカーブ比較](screenshots/gamma-correction.png)
 
 #### Camera Settings
 
@@ -298,7 +298,7 @@ Preset 機能で設定を保存できます。Presets ボタンから保存や�
 
 Share ボタンをクリックすると現在の設定が URL にエンコードされます。URL をコピーして他の人と共有できます。URL を開くと同じ設定が復元されます。
 
-![Share ダイアログ：設定をURLとして共有](https://raw.githubusercontent.com/yatakabs/EasingVisualizer/main/docs/screenshots/share-dialog.png)
+![Share ダイアログ：設定をURLとして共有](screenshots/share-dialog.png)
 
 便利です。
 
