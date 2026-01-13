@@ -90,7 +90,7 @@ Easing Visualizer というド直球の名前です。
 
 ## Easing Visualizer
 
-[Easing Visualizer](https://yatakabs.github.io/easingvisualizer/) は、イージング関数を視覚的に比較・試用できるウェブアプリケーションです。
+[Easing Visualizer](https://yatakabs.github.io/EasingVisualizer/) は、イージング関数を視覚的に比較・試用できるウェブアプリケーションです。
 
 「[Script Mapper](https://github.com/hibit-at/Scriptmapper) でブックマークを書く前に、どの関数がどんな動きをするか知りたい」「イージング関数多すぎて選べない」という問題を解決するために作りました。
 
@@ -304,7 +304,7 @@ Share ボタンをクリックすると現在の設定が URL にエンコード
 
 ## おわりに
 
-[Easing Visualizer](https://yatakabs.github.io/easingvisualizer/) でイージング関数を比較できます。[Script Mapper](https://github.com/hibit-at/Scriptmapper) モードでカメラパスの動きも確認できます。
+[Easing Visualizer](https://yatakabs.github.io/EasingVisualizer/) でイージング関数を比較できます。[Script Mapper](https://github.com/hibit-at/Scriptmapper) モードでカメラパスの動きも確認できます。
 
 [Script Mapper](https://github.com/hibit-at/Scriptmapper) と [ChroMapper-CameraMovement プラグイン](https://github.com/rynan4818/ChroMapper-CameraMovement)でカメラスクリプトを作る時の補助ツールとして使ってもらえると嬉しいです。便利かはわかりません。
 もし使ってみて、「便利だった！」とか「ここがもうちょっとこうだったら嬉しいな」とかあれば、ぜひフィードバックをください。実際に使う人の意見を可能な限り取り入れて改善していければと思います。
@@ -313,7 +313,7 @@ Share ボタンをクリックすると現在の設定が URL にエンコード
 ## 免責事項
 このツールの利用によって生じた、いかなる不利益も、開発者は一切の責任を負いません。あしからず。
 
-バグとかあったらごめんなさい。[GitHub の Issue](https://github.com/yatakabs/easingvisualizer/issues) とか Twitter や Discord 、配信のコメントなどでも構いませんので、教えてもらえたら助かります。
+バグとかあったらごめんなさい。[GitHub の Issue](https://github.com/yatakabs/EasingVisualizer/issues) とか Twitter や Discord 、配信のコメントなどでも構いませんので、教えてもらえたら助かります。
 
 お返事なども遅れがちになるかもしれませんが、ご容赦ください。
 
